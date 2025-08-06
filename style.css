@@ -1,0 +1,191 @@
+body {
+  font-family: sans-serif;
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+  line-height: 1.6;
+  color: #333;
+}
+h1, h2 {
+  color: #926400;
+}
+header {
+  text-align: center;
+  margin-bottom: 0px;
+  margin-top: 0px;
+}
+nav a {
+  margin: 0 10px;
+  text-decoration: none;
+  color: #493602/*#2c3e50;*/
+}
+section {
+  margin-bottom: 40px;
+}
+
+a:link {
+  color: #493602;
+  background-color: transparent;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+a:hover {
+  color: red;
+  background-color: transparent;
+  text-decoration: underline;
+}
+
+a:active {
+  color: yellow;
+  background-color: transparent;
+  text-decoration: underline;
+}
+
+.sticky-header {
+  position: sticky;
+  justify-items: center;
+  margin-top: 0px;
+  top: 0; /* Distance from the top when it "sticks" */
+  background-color: rgb(223, 187, 134);
+  padding: 10px;
+  z-index: 1000; /* Ensure it's on top of other content */
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); /* Optional shadow for clarity */
+}
+
+/* My Photo */
+.profile-thumbnail {
+  position: relative;
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  overflow: hidden; /* Keeps the circle shape */
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  display: inline-block;
+  margin-right: 15px; /* if text is beside */
+}
+
+/* Base profile image */
+.profile-thumbnail .profile-default {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+  position: relative;
+  z-index: 1;
+  transition: opacity 0.7s ease-in-out;
+  opacity: 1;
+}
+
+/* Hover image */
+.profile-thumbnail .profile-hover {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 2;
+  transition: opacity 0.7s ease-in-out;
+  opacity: 0;
+}
+
+/* Hover swap */
+.profile-thumbnail:hover .profile-default {
+  opacity: 0;
+}
+
+.profile-thumbnail:hover .profile-hover {
+  opacity: 1;
+}
+/* Publications Section */
+.pub-title {
+  font-size: 1.3em;
+  font-weight: bold;
+}
+.pub-item {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 20px;
+}
+
+.pub-text {
+  margin: 0;
+  padding-top: 2px;
+  line-height: 1.5;
+}
+
+.pub-thumbnail {
+  position: relative;
+  width: 250px;
+  height: auto;
+  border-radius: 4px;
+  margin-right: 15px;
+  /*box-shadow: 0 2px 2px rgba(0, 0, 0, 0.1);*/
+}
+
+.pub-thumbnail img {
+  width: 250px;
+  height: auto;
+  border-radius: 0px;
+  position: relative;
+  top: 0;
+  left: 0;
+  opacity: 1;
+  transition: .7s ease-in-out;
+}
+
+.pub-thumbnail .img-default {
+  width: 250px;
+  height: auto;
+  border-radius: 4px;
+  transition: opacity 0.7s ease-in-out;
+  display: block;
+  position: relative; /* keeps it in flow */
+  z-index: 1;
+  opacity: 1;
+}
+.pub-thumbnail:hover .img-default {
+  opacity: 0;
+}
+
+/* Hover image: hidden by default, shows on hover */
+.pub-thumbnail .img-hover {
+  width: 250px;
+  height: auto;
+  border-radius: 4px;
+  position: absolute;
+  top: 0;
+  left: 0;
+  opacity: 0;
+  z-index: 2;
+  transition: opacity 0.7s ease-in-out;
+}
+
+.pub-thumbnail:hover .img-hover {
+  opacity: 1;
+}
+
+/* Projects Section */
+.proj-item {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 20px;
+}
+
+.proj-title {
+  font-size: 1.3em;
+  font-weight: bold;
+}
+
+.proj-text {
+  margin: 0;
+  line-height: 1.5;
+}
+.proj-description {
+  margin: 0;
+  line-height: 1.5;
+  text-align: justify;
+}
+
